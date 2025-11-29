@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Space Invaders</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score-board">PUNTOS: <span id="score">0</span></div>
+            <div id="start-screen" class="screen active">
+                <h1>SPACE INVADERS</h1>
+                <p>Presiona <span class="key">ESPACIO</span> para comenzar</p>
+                <p class="controls">← → Mover | ESPACIO Disparar</p>
+            </div>
+            <div id="game-over-screen" class="screen">
+                <h1>GAME OVER</h1>
+                <p>Puntuación Final: <span id="final-score">0</span></p>
+                <button id="restart-btn">Jugar de Nuevo</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
